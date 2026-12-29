@@ -1,0 +1,31 @@
+name: IMPULSE native offline verifier
+on:
+  push:
+    branches: [research/impulse02-rust-verifier]
+permissions:
+  contents: read
+jobs:
+  verify:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: ubuntu-24.04
+            suffix: ""
+          - os: windows-2025
+            suffix: ".exe"
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: research/impulse02-results/rust-verifier
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - run: rustup toolchain install 1.85.1 --profile minimal --component rustfmt --component clippy
+      - run: cargo +1.85.1 fmt --check
+      - run: cargo +1.85.1 clippy --locked --all-targets -- -D warnings
+      - run: cargo +1.85.1 test --locked
+      - run: cargo +1.85.1 build --release --locked
+      - run: python tests/check.py target/release/impulse-verify${{ matrix.suffix }} ..
