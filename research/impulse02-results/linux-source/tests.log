@@ -1,0 +1,12 @@
+test_abstain_small_gain (test_warmbench.Tests.test_abstain_small_gain) ... ok
+test_archive_path (test_warmbench.Tests.test_archive_path) ... ok
+test_archive_valid_and_escape (test_warmbench.Tests.test_archive_valid_and_escape) ... ok
+test_freeze_prefers_equal_fast_mode (test_warmbench.Tests.test_freeze_prefers_equal_fast_mode) ... ok
+test_parity_requires_all_ids (test_warmbench.Tests.test_parity_requires_all_ids) ... ok
+test_parity_requires_stability (test_warmbench.Tests.test_parity_requires_stability) ... ok
+test_report_suppresses_nonparity (test_warmbench.Tests.test_report_suppresses_nonparity) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.002s
+
+OK

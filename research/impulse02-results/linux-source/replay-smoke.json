@@ -1,0 +1,1428 @@
+{
+  "raw_sha256": "59db7b090e3a3f63b7483d6112af3eb293a12c4d66cc1d061917ddaf892dfa52",
+  "rows": 96,
+  "blocks": 32,
+  "unique_prompts": 24,
+  "full_grid_seed_and_progress_log_verified": true,
+  "all_cache_token_counts_zero": true,
+  "winners": {
+    "copy": "simple",
+    "edit": "simple",
+    "json": "plain",
+    "explain": "mod-default"
+  },
+  "category_mode_block_costs_s": {
+    "dev": {
+      "copy": {
+        "plain": [
+          1.1299998690000166
+        ],
+        "simple": [
+          1.0074315780000234
+        ],
+        "mod-default": [
+          1.7099197840001352
+        ],
+        "mod-dense": [
+          1.3350173750000067
+        ]
+      },
+      "edit": {
+        "plain": [
+          2.0310030739999547
+        ],
+        "simple": [
+          1.6292934460000197
+        ],
+        "mod-default": [
+          1.7354369199999837
+        ],
+        "mod-dense": [
+          1.8620855149999898
+        ]
+      },
+      "json": {
+        "plain": [
+          0.9916102270000238
+        ],
+        "simple": [
+          1.009334775999946
+        ],
+        "mod-default": [
+          1.00003060500012
+        ],
+        "mod-dense": [
+          1.010276742999963
+        ]
+      },
+      "explain": {
+        "plain": [
+          0.8725262769999063
+        ],
+        "simple": [
+          0.8115871169999309
+        ],
+        "mod-default": [
+          0.7783137269998406
+        ],
+        "mod-dense": [
+          0.9133235029999014
+        ]
+      }
+    },
+    "holdout": {
+      "copy": {
+        "plain": [
+          1.4179464079999207
+        ],
+        "simple": [
+          1.0300825000000486
+        ],
+        "mod-default": [
+          1.4751547420000861
+        ],
+        "mod-dense": [
+          1.1824005710000165
+        ]
+      },
+      "edit": {
+        "plain": [
+          2.124358936999897
+        ],
+        "simple": [
+          2.250107149000087
+        ],
+        "mod-default": [
+          2.3932753100000355
+        ],
+        "mod-dense": [
+          2.1643812289999005
+        ]
+      },
+      "json": {
+        "plain": [
+          1.0138795150000988
+        ],
+        "simple": [
+          0.9389329299999645
+        ],
+        "mod-default": [
+          1.0126646759999858
+        ],
+        "mod-dense": [
+          0.8928629289998753
+        ]
+      },
+      "explain": {
+        "plain": [
+          0.8375047079999831
+        ],
+        "simple": [
+          0.7430943310000657
+        ],
+        "mod-default": [
+          1.0105898350000189
+        ],
+        "mod-dense": [
+          0.889028522999979
+        ]
+      }
+    }
+  },
+  "parity_per_id": {
+    "dev": {
+      "copy": {
+        "plain": {
+          "dev-copy-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-copy-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-copy-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "simple": {
+          "dev-copy-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-copy-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-copy-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-default": {
+          "dev-copy-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-copy-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-copy-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-dense": {
+          "dev-copy-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-copy-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-copy-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        }
+      },
+      "edit": {
+        "plain": {
+          "dev-edit-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-edit-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-edit-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "simple": {
+          "dev-edit-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-edit-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-edit-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-default": {
+          "dev-edit-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-edit-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-edit-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-dense": {
+          "dev-edit-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-edit-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-edit-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        }
+      },
+      "json": {
+        "plain": {
+          "dev-json-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-json-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-json-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "simple": {
+          "dev-json-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-json-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-json-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-default": {
+          "dev-json-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-json-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-json-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-dense": {
+          "dev-json-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-json-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-json-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        }
+      },
+      "explain": {
+        "plain": {
+          "dev-explain-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-explain-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-explain-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "simple": {
+          "dev-explain-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-explain-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-explain-2": {
+            "tokens_equal": false,
+            "stop_equal": true,
+            "token_and_stop_equal": false,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 0
+          }
+        },
+        "mod-default": {
+          "dev-explain-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-explain-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-explain-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-dense": {
+          "dev-explain-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-explain-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "dev-explain-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        }
+      }
+    },
+    "holdout": {
+      "copy": {
+        "plain": {
+          "holdout-copy-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-copy-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-copy-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "simple": {
+          "holdout-copy-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-copy-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-copy-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-default": {
+          "holdout-copy-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-copy-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-copy-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-dense": {
+          "holdout-copy-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-copy-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-copy-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        }
+      },
+      "edit": {
+        "plain": {
+          "holdout-edit-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-edit-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-edit-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "eos",
+            "baseline_length": 10,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "simple": {
+          "holdout-edit-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-edit-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-edit-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "eos",
+            "baseline_length": 10,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-default": {
+          "holdout-edit-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-edit-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-edit-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "eos",
+            "baseline_length": 10,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-dense": {
+          "holdout-edit-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-edit-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-edit-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "eos",
+            "baseline_length": 10,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        }
+      },
+      "json": {
+        "plain": {
+          "holdout-json-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-json-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-json-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "simple": {
+          "holdout-json-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-json-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-json-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-default": {
+          "holdout-json-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-json-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-json-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-dense": {
+          "holdout-json-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-json-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-json-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        }
+      },
+      "explain": {
+        "plain": {
+          "holdout-explain-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-explain-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-explain-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "simple": {
+          "holdout-explain-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-explain-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-explain-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-default": {
+          "holdout-explain-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-explain-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-explain-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        },
+        "mod-dense": {
+          "holdout-explain-0": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-explain-1": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          },
+          "holdout-explain-2": {
+            "tokens_equal": true,
+            "stop_equal": true,
+            "token_and_stop_equal": true,
+            "output_text_equal": null,
+            "baseline_stop": "limit",
+            "baseline_length": 16,
+            "pairwise_repetitions_tokens_equal": 1
+          }
+        }
+      }
+    }
+  },
+  "holdout_sum_category_medians_s": {
+    "plain": 5.3936895679999,
+    "simple": 4.962216910000166,
+    "mod-default": 5.891684563000126,
+    "mod-dense": 5.128673251999771,
+    "selected": 5.304658999000253
+  },
+  "holdout_parity": {
+    "plain": {
+      "unique_prompt_n": 12,
+      "stream_parity": 12,
+      "full_eos_stream_parity": 1,
+      "capped_prefix_parity": 11,
+      "pairwise_repetition_parity": 12,
+      "output_text_parity": null
+    },
+    "simple": {
+      "unique_prompt_n": 12,
+      "stream_parity": 12,
+      "full_eos_stream_parity": 1,
+      "capped_prefix_parity": 11,
+      "pairwise_repetition_parity": 12,
+      "output_text_parity": null
+    },
+    "mod-default": {
+      "unique_prompt_n": 12,
+      "stream_parity": 12,
+      "full_eos_stream_parity": 1,
+      "capped_prefix_parity": 11,
+      "pairwise_repetition_parity": 12,
+      "output_text_parity": null
+    },
+    "mod-dense": {
+      "unique_prompt_n": 12,
+      "stream_parity": 12,
+      "full_eos_stream_parity": 1,
+      "capped_prefix_parity": 11,
+      "pairwise_repetition_parity": 12,
+      "output_text_parity": null
+    },
+    "selected": {
+      "unique_prompt_n": 12,
+      "stream_parity": 12,
+      "full_eos_stream_parity": 1,
+      "capped_prefix_parity": 11,
+      "pairwise_repetition_parity": 12,
+      "output_text_parity": null
+    }
+  },
+  "holdout_metrics": {
+    "plain": {
+      "request_n": 12,
+      "ready_s": {
+        "median": 0.43388624500005335,
+        "p95": 0.4983673259999932,
+        "n": 4
+      },
+      "first_wall_s": {
+        "median": 0.45528181399998857,
+        "p95": 0.7876219699999183,
+        "n": 4
+      },
+      "cold_ready_plus_first_s": {
+        "median": 0.9103544700000157,
+        "p95": 1.243616473999964,
+        "n": 4
+      },
+      "warm_wall_s": {
+        "median": 0.38537542550000126,
+        "p95": 0.8377787919999946,
+        "n": 8
+      },
+      "ttft_s": {
+        "median": 0.2226875095000196,
+        "p95": 0.6439243369999303,
+        "n": 12
+      },
+      "cold_ttft_s": {
+        "median": 0.2488327380000328,
+        "p95": 0.5590479559999721,
+        "n": 4
+      },
+      "warm_ttft_s": {
+        "median": 0.2226875095000196,
+        "p95": 0.6439243369999303,
+        "n": 8
+      },
+      "rss_peak_request_kib": {
+        "median": 603456.0,
+        "max": 612936
+      },
+      "rss_peak_end_of_block_kib": {
+        "median": 603502.0,
+        "max": 612936
+      },
+      "stop_counts": {
+        "limit": 11,
+        "eos": 1
+      }
+    },
+    "simple": {
+      "request_n": 12,
+      "ready_s": {
+        "median": 0.37043144500000835,
+        "p95": 0.49992398400002,
+        "n": 4
+      },
+      "first_wall_s": {
+        "median": 0.3482172344999981,
+        "p95": 0.8348588740000196,
+        "n": 4
+      },
+      "cold_ready_plus_first_s": {
+        "median": 0.7186486795000064,
+        "p95": 1.3347828580000396,
+        "n": 4
+      },
+      "warm_wall_s": {
+        "median": 0.30446295000001555,
+        "p95": 0.7338079920000382,
+        "n": 8
+      },
+      "ttft_s": {
+        "median": 0.18703135599997722,
+        "p95": 0.5906640720000951,
+        "n": 12
+      },
+      "cold_ttft_s": {
+        "median": 0.2102512289999936,
+        "p95": 0.5906640720000951,
+        "n": 4
+      },
+      "warm_ttft_s": {
+        "median": 0.18581283650001978,
+        "p95": 0.5430931880000571,
+        "n": 8
+      },
+      "rss_peak_request_kib": {
+        "median": 611742.0,
+        "max": 617992
+      },
+      "rss_peak_end_of_block_kib": {
+        "median": 614470.0,
+        "max": 617992
+      },
+      "stop_counts": {
+        "limit": 11,
+        "eos": 1
+      }
+    },
+    "mod-default": {
+      "request_n": 12,
+      "ready_s": {
+        "median": 0.37402688150001495,
+        "p95": 0.4997385919999715,
+        "n": 4
+      },
+      "first_wall_s": {
+        "median": 0.4370121519999657,
+        "p95": 0.7861953430000312,
+        "n": 4
+      },
+      "cold_ready_plus_first_s": {
+        "median": 0.8738231184999563,
+        "p95": 1.158432021000067,
+        "n": 4
+      },
+      "warm_wall_s": {
+        "median": 0.403333926000073,
+        "p95": 0.8527712200000224,
+        "n": 8
+      },
+      "ttft_s": {
+        "median": 0.2135348720000252,
+        "p95": 0.6420118889999458,
+        "n": 12
+      },
+      "cold_ttft_s": {
+        "median": 0.245481634999976,
+        "p95": 0.5716205710000395,
+        "n": 4
+      },
+      "warm_ttft_s": {
+        "median": 0.2135348720000252,
+        "p95": 0.6420118889999458,
+        "n": 8
+      },
+      "rss_peak_request_kib": {
+        "median": 619622.0,
+        "max": 628384
+      },
+      "rss_peak_end_of_block_kib": {
+        "median": 619668.0,
+        "max": 628384
+      },
+      "stop_counts": {
+        "limit": 11,
+        "eos": 1
+      }
+    },
+    "mod-dense": {
+      "request_n": 12,
+      "ready_s": {
+        "median": 0.3697663509999529,
+        "p95": 0.5465758399999459,
+        "n": 4
+      },
+      "first_wall_s": {
+        "median": 0.340894204499989,
+        "p95": 0.7249691989999292,
+        "n": 4
+      },
+      "cold_ready_plus_first_s": {
+        "median": 0.7106605554999419,
+        "p95": 1.271545038999875,
+        "n": 4
+      },
+      "warm_wall_s": {
+        "median": 0.35179711149999093,
+        "p95": 0.7618679229999543,
+        "n": 8
+      },
+      "ttft_s": {
+        "median": 0.17302764449993902,
+        "p95": 0.6446869310000238,
+        "n": 12
+      },
+      "cold_ttft_s": {
+        "median": 0.17421392549999837,
+        "p95": 0.5667586019999362,
+        "n": 4
+      },
+      "warm_ttft_s": {
+        "median": 0.17302764449993902,
+        "p95": 0.6446869310000238,
+        "n": 8
+      },
+      "rss_peak_request_kib": {
+        "median": 619662.0,
+        "max": 628456
+      },
+      "rss_peak_end_of_block_kib": {
+        "median": 619708.0,
+        "max": 628456
+      },
+      "stop_counts": {
+        "limit": 11,
+        "eos": 1
+      }
+    },
+    "selected": {
+      "request_n": 12,
+      "ready_s": {
+        "median": 0.39283066350003537,
+        "p95": 0.49992398400002,
+        "n": 4
+      },
+      "first_wall_s": {
+        "median": 0.3688475120000021,
+        "p95": 0.8348588740000196,
+        "n": 4
+      },
+      "cold_ready_plus_first_s": {
+        "median": 0.7600138360000415,
+        "p95": 1.3347828580000396,
+        "n": 4
+      },
+      "warm_wall_s": {
+        "median": 0.3355571355000393,
+        "p95": 0.7338079920000382,
+        "n": 8
+      },
+      "ttft_s": {
+        "median": 0.1987398615000302,
+        "p95": 0.5906640720000951,
+        "n": 12
+      },
+      "cold_ttft_s": {
+        "median": 0.2129673660000435,
+        "p95": 0.5906640720000951,
+        "n": 4
+      },
+      "warm_ttft_s": {
+        "median": 0.1987398615000302,
+        "p95": 0.5430931880000571,
+        "n": 8
+      },
+      "rss_peak_request_kib": {
+        "median": 616330.0,
+        "max": 617992
+      },
+      "rss_peak_end_of_block_kib": {
+        "median": 616794.0,
+        "max": 617992
+      },
+      "stop_counts": {
+        "limit": 11,
+        "eos": 1
+      }
+    }
+  },
+  "matched_block_comparison_selected": {
+    "plain": {
+      "selected_faster_n": 1,
+      "equal_n": 1,
+      "slower_n": 2,
+      "median_pair_pct": -2.9596743236285694,
+      "min_pct": -20.666764657762293,
+      "max_pct": 27.353918724401726
+    },
+    "simple": {
+      "selected_faster_n": 0,
+      "equal_n": 2,
+      "slower_n": 2,
+      "median_pair_pct": -3.991051043450844,
+      "min_pct": -35.9975164445077,
+      "max_pct": 0.0
+    },
+    "mod-default": {
+      "selected_faster_n": 2,
+      "equal_n": 1,
+      "slower_n": 1,
+      "median_pair_pct": 2.9910508081067047,
+      "min_pct": -0.11996458738066096,
+      "max_pct": 30.171224030137132
+    },
+    "mod-dense": {
+      "selected_faster_n": 1,
+      "equal_n": 0,
+      "slower_n": 3,
+      "median_pair_pct": -8.757264298708689,
+      "min_pct": -13.67349965216389,
+      "max_pct": 12.8821039786157
+    }
+  },
+  "selected_reduction_vs_plain_pct": 1.6506431799088728,
+  "selected_reduction_vs_mod_default_pct": 9.96362852971463,
+  "all_mode_wall_reduction_pct_vs_plain": {
+    "plain": 0.0,
+    "simple": 7.999582707903851,
+    "mod-default": -9.232919112638038,
+    "mod-dense": 4.913451407593749,
+    "selected": 1.6506431799088728
+  },
+  "bootstrap": null,
+  "limits": "Replay of archive, not independent execution; token parity at EOS/cap does not measure answer accuracy; small corpus; selected modes are matched-block counterfactual, not live routing."
+}

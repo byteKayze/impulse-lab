@@ -1,0 +1,35 @@
+{
+  "source_archive_sha256": "d6d3f6d3adffbd578c1e874a5dc95bb3fe9d27f7d51713da913c3bc3b4ea3375",
+  "initial_harness_archive_sha256": "2b59299e7d92d8288baef05652484c2192d9917f59e8f81fc9c71987c7183da1",
+  "source_archive_manifest_members_verified": 22,
+  "raw_rows": [
+    {
+      "path": "linux-results/trials.jsonl",
+      "records": 288,
+      "removed_fields": [
+        "output"
+      ],
+      "original_sha256": "08449465b1d635390162b6c6f805d538b94915e8a1e4d46863509c9038ef76ee",
+      "sanitized_sha256": "41a4756424f23cc5798761256dae9156ce24bc7a50e3830d5f641f8e624a5289"
+    },
+    {
+      "path": "smoke-results/trials.jsonl",
+      "records": 96,
+      "removed_fields": [
+        "output"
+      ],
+      "original_sha256": "c4da58fbf405bad223bfb2656d81026cade9026b7aa0006fa8446dc1b314e674",
+      "sanitized_sha256": "59db7b090e3a3f63b7483d6112af3eb293a12c4d66cc1d061917ddaf892dfa52"
+    }
+  ],
+  "description": "Removed only generated natural-language output from trials, preserving exact token-ID streams, stop types, numerical timings and workload IDs; original prompts are the fixed synthetic corpus. Source and included log files are byte-identical. Original archive retained privately; no provider URL/session keys or local files included.",
+  "omitted_original_archive_members": [
+    "RESULTS.md",
+    "verify_results.py",
+    "independent-audit.log",
+    "linux-results/independent_audit.json",
+    "SHA256SUMS"
+  ],
+  "omission_reason": "Replace original report/verifier/derived logs with independent replay and cautions. Cannot independently regenerate server-log acceptance observations because underlying server logs were not supplied. New manifest generated for subset.",
+  "privacy_caveat": "Pattern scan is not proof of no secrets; token IDs reconstruct synthetic-generated text under the model tokenizer. No user prompts, credentials, private paths or signed URLs observed in archived corpus/outputs."
+}
