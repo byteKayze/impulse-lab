@@ -1,0 +1,37 @@
+name: IMPULSE 0.2 Windows CPU experiment
+on:
+  push:
+    branches: ['research/impulse02-windows']
+    paths:
+      - 'research/impulse02/**'
+      - '.github/workflows/impulse02-windows.yml'
+permissions:
+  contents: read
+concurrency:
+  group: impulse02-windows-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  native-windows-cpu:
+    runs-on: windows-2025
+    timeout-minutes: 30
+    env:
+      PYTHONUTF8: '1'
+      PYTHONDONTWRITEBYTECODE: '1'
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: research/impulse02
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          persist-credentials: false
+      - name: Confirm pinned Python and source-only tests
+        run: |
+          py -3.12 --version
+          py -3.12 -B -m unittest -v test_warmbench.py test_hardening.py
+      - name: Actual CPU experiment, fixed protocol
+        run: |
+          py -3.12 -B reproduce.py --out windows-results --runs 3 --threads 4 --tokens 64
+      - name: Export validated synthetic measurements into logs
+        run: |
+          py -3.12 -B export_ci.py windows-results
