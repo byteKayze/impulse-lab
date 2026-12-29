@@ -1,0 +1,86 @@
+{
+  "copy": {
+    "mode": "simple",
+    "dev": {
+      "plain": {
+        "parity": true,
+        "median_block_wall_s": 4.531202500000063
+      },
+      "simple": {
+        "parity": true,
+        "median_block_wall_s": 2.5795490999998947
+      },
+      "mod-default": {
+        "parity": true,
+        "median_block_wall_s": 3.3743667000001096
+      },
+      "mod-dense": {
+        "parity": true,
+        "median_block_wall_s": 3.3745719000000918
+      }
+    }
+  },
+  "edit": {
+    "mode": "simple",
+    "dev": {
+      "plain": {
+        "parity": true,
+        "median_block_wall_s": 6.571285300000227
+      },
+      "simple": {
+        "parity": true,
+        "median_block_wall_s": 5.645903500000031
+      },
+      "mod-default": {
+        "parity": true,
+        "median_block_wall_s": 6.57727890000001
+      },
+      "mod-dense": {
+        "parity": true,
+        "median_block_wall_s": 6.5240440999998555
+      }
+    }
+  },
+  "json": {
+    "mode": "plain",
+    "dev": {
+      "plain": {
+        "parity": true,
+        "median_block_wall_s": 3.8464031999999406
+      },
+      "simple": {
+        "parity": true,
+        "median_block_wall_s": 4.108331600000156
+      },
+      "mod-default": {
+        "parity": true,
+        "median_block_wall_s": 3.8567831000000297
+      },
+      "mod-dense": {
+        "parity": true,
+        "median_block_wall_s": 3.8956484999998793
+      }
+    }
+  },
+  "explain": {
+    "mode": "plain",
+    "dev": {
+      "plain": {
+        "parity": true,
+        "median_block_wall_s": 4.280779500000108
+      },
+      "simple": {
+        "parity": true,
+        "median_block_wall_s": 4.29764420000015
+      },
+      "mod-default": {
+        "parity": true,
+        "median_block_wall_s": 4.239938799999891
+      },
+      "mod-dense": {
+        "parity": true,
+        "median_block_wall_s": 4.242460300000175
+      }
+    }
+  }
+}

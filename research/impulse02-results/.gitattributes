@@ -1,0 +1,3 @@
+# Recorded evidence is byte-pinned (Windows meta/summary may use CRLF).
+windows/* -text
+linux/* -text
