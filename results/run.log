@@ -1,0 +1,122 @@
+  1 d-json1-1-n4m8             wall=1.267s ttft=0.204s tokens=64 acceptance=0.16667
+  2 d-json1-1-n6m16            wall=1.304s ttft=0.210s tokens=64 acceptance=0.0
+  3 d-json1-1-plain            wall=1.182s ttft=0.256s tokens=64 acceptance=None
+  4 d-json2-2-n4m8             wall=1.048s ttft=0.213s tokens=64 acceptance=0.0
+  5 d-json2-2-n6m16            wall=1.070s ttft=0.217s tokens=64 acceptance=None
+  6 d-json2-2-plain            wall=0.983s ttft=0.221s tokens=64 acceptance=None
+  7 d-explain1-1-plain         wall=0.935s ttft=0.150s tokens=64 acceptance=None
+  8 d-explain1-1-n4m8          wall=1.208s ttft=0.168s tokens=64 acceptance=None
+  9 d-explain1-1-n6m16         wall=0.978s ttft=0.145s tokens=64 acceptance=None
+ 10 d-explain1-2-n6m16         wall=1.004s ttft=0.177s tokens=64 acceptance=None
+ 11 d-explain1-2-plain         wall=1.070s ttft=0.201s tokens=64 acceptance=None
+ 12 d-explain1-2-n4m8          wall=1.193s ttft=0.159s tokens=64 acceptance=None
+ 13 d-explain2-2-n6m16         wall=0.893s ttft=0.150s tokens=64 acceptance=None
+ 14 d-explain2-2-plain         wall=0.966s ttft=0.152s tokens=64 acceptance=None
+ 15 d-explain2-2-n4m8          wall=1.067s ttft=0.169s tokens=64 acceptance=None
+ 16 d-copy2-1-plain            wall=1.008s ttft=0.225s tokens=59 acceptance=None
+ 17 d-copy2-1-n4m8             wall=0.877s ttft=0.343s tokens=59 acceptance=0.85417
+ 18 d-copy2-1-n6m16            wall=0.824s ttft=0.271s tokens=59 acceptance=0.85106
+ 19 d-copy2-2-n6m16            wall=0.799s ttft=0.287s tokens=59 acceptance=0.85106
+ 20 d-copy2-2-plain            wall=1.195s ttft=0.323s tokens=59 acceptance=None
+ 21 d-copy2-2-n4m8             wall=0.952s ttft=0.319s tokens=59 acceptance=0.85417
+ 22 d-mix2-1-plain             wall=1.159s ttft=0.248s tokens=64 acceptance=None
+ 23 d-mix2-1-n6m16             wall=1.068s ttft=0.174s tokens=64 acceptance=None
+ 24 d-mix2-1-n4m8              wall=1.155s ttft=0.207s tokens=64 acceptance=0.0
+ 25 d-json2-1-plain            wall=1.140s ttft=0.222s tokens=64 acceptance=None
+ 26 d-json2-1-n6m16            wall=1.055s ttft=0.229s tokens=64 acceptance=None
+ 27 d-json2-1-n4m8             wall=1.250s ttft=0.242s tokens=64 acceptance=0.0
+ 28 d-mix1-0-n4m8              wall=1.238s ttft=0.253s tokens=64 acceptance=0.29167
+ 29 d-mix1-0-n6m16             wall=1.326s ttft=0.238s tokens=64 acceptance=0.0625
+ 30 d-mix1-0-plain             wall=1.158s ttft=0.231s tokens=64 acceptance=None
+ 31 d-json1-0-n4m8             wall=1.293s ttft=0.199s tokens=64 acceptance=0.16667
+ 32 d-json1-0-n6m16            wall=1.140s ttft=0.245s tokens=64 acceptance=0.0
+ 33 d-json1-0-plain            wall=1.112s ttft=0.242s tokens=64 acceptance=None
+ 34 d-mix2-0-n6m16             wall=1.134s ttft=0.187s tokens=64 acceptance=None
+ 35 d-mix2-0-n4m8              wall=1.035s ttft=0.177s tokens=64 acceptance=0.0
+ 36 d-mix2-0-plain             wall=0.883s ttft=0.184s tokens=64 acceptance=None
+ 37 d-mix2-2-n4m8              wall=1.300s ttft=0.181s tokens=64 acceptance=0.0
+ 38 d-mix2-2-plain             wall=1.001s ttft=0.173s tokens=64 acceptance=None
+ 39 d-mix2-2-n6m16             wall=0.992s ttft=0.162s tokens=64 acceptance=None
+ 40 d-mix1-1-plain             wall=1.186s ttft=0.249s tokens=64 acceptance=None
+ 41 d-mix1-1-n4m8              wall=1.243s ttft=0.250s tokens=64 acceptance=0.29167
+ 42 d-mix1-1-n6m16             wall=1.268s ttft=0.254s tokens=64 acceptance=0.0625
+ 43 d-json2-0-plain            wall=1.140s ttft=0.221s tokens=64 acceptance=None
+ 44 d-json2-0-n6m16            wall=1.114s ttft=0.226s tokens=64 acceptance=None
+ 45 d-json2-0-n4m8             wall=1.344s ttft=0.229s tokens=64 acceptance=0.0
+ 46 d-copy1-0-n6m16            wall=0.873s ttft=0.354s tokens=64 acceptance=1.0
+ 47 d-copy1-0-plain            wall=1.199s ttft=0.334s tokens=64 acceptance=None
+ 48 d-copy1-0-n4m8             wall=0.914s ttft=0.326s tokens=64 acceptance=1.0
+ 49 d-explain1-0-n6m16         wall=1.123s ttft=0.178s tokens=64 acceptance=None
+ 50 d-explain1-0-n4m8          wall=0.997s ttft=0.165s tokens=64 acceptance=None
+ 51 d-explain1-0-plain         wall=0.990s ttft=0.159s tokens=64 acceptance=None
+ 52 d-copy1-2-plain            wall=1.019s ttft=0.300s tokens=64 acceptance=None
+ 53 d-copy1-2-n6m16            wall=0.649s ttft=0.295s tokens=64 acceptance=1.0
+ 54 d-copy1-2-n4m8             wall=0.850s ttft=0.331s tokens=64 acceptance=1.0
+ 55 d-json1-2-n6m16            wall=1.221s ttft=0.264s tokens=64 acceptance=0.0
+ 56 d-json1-2-n4m8             wall=1.400s ttft=0.239s tokens=64 acceptance=0.16667
+ 57 d-json1-2-plain            wall=1.089s ttft=0.256s tokens=64 acceptance=None
+ 58 d-mix1-2-n4m8              wall=1.254s ttft=0.244s tokens=64 acceptance=0.29167
+ 59 d-mix1-2-n6m16             wall=1.276s ttft=0.250s tokens=64 acceptance=0.0625
+ 60 d-mix1-2-plain             wall=1.079s ttft=0.255s tokens=64 acceptance=None
+ 61 d-explain2-1-plain         wall=1.146s ttft=0.174s tokens=64 acceptance=None
+ 62 d-explain2-1-n4m8          wall=1.184s ttft=0.179s tokens=64 acceptance=None
+ 63 d-explain2-1-n6m16         wall=1.200s ttft=0.198s tokens=64 acceptance=None
+ 64 d-copy2-0-plain            wall=1.306s ttft=0.319s tokens=59 acceptance=None
+ 65 d-copy2-0-n6m16            wall=0.902s ttft=0.349s tokens=59 acceptance=0.85106
+ 66 d-copy2-0-n4m8             wall=0.981s ttft=0.314s tokens=59 acceptance=0.85417
+ 67 d-copy1-1-n4m8             wall=0.978s ttft=0.342s tokens=64 acceptance=1.0
+ 68 d-copy1-1-plain            wall=1.433s ttft=0.374s tokens=64 acceptance=None
+ 69 d-copy1-1-n6m16            wall=0.727s ttft=0.271s tokens=64 acceptance=1.0
+ 70 d-explain2-0-plain         wall=1.088s ttft=0.190s tokens=64 acceptance=None
+ 71 d-explain2-0-n6m16         wall=1.083s ttft=0.158s tokens=64 acceptance=None
+ 72 d-explain2-0-n4m8          wall=1.137s ttft=0.180s tokens=64 acceptance=None
+FIXED MODE {'fixed_mode': 'n6m16', 'threshold': 2.0, 'plain_dev_cost_s': 8.882542453000156, 'dev_variants': {'n4m8': {'cost': 9.137889094999878, 'parity': False}, 'n6m16': {'cost': 8.272517317000109, 'parity': True}}, 'dev_candidates': [{'threshold': -1, 'cost': 8.272517317000109, 'enabled': ['d-copy1', 'd-copy2', 'd-json1', 'd-json2', 'd-explain1', 'd-explain2', 'd-mix1', 'd-mix2']}, {'threshold': 0.0, 'cost': 8.272517317000109, 'enabled': ['d-copy1', 'd-copy2', 'd-json1', 'd-json2', 'd-explain1', 'd-explain2', 'd-mix1', 'd-mix2']}, {'threshold': 2.0, 'cost': 8.148416388999976, 'enabled': ['d-copy1', 'd-copy2', 'd-json1']}, {'threshold': 3.0, 'cost': 8.511864839000168, 'enabled': ['d-copy2']}, {'threshold': 4.0, 'cost': 8.882542453000156, 'enabled': []}], 'picked_dev': {'threshold': 2.0, 'cost': 8.148416388999976, 'enabled': ['d-copy1', 'd-copy2', 'd-json1']}}
+ 73 h-mix1-2-plain             wall=1.207s ttft=0.235s tokens=64 acceptance=None
+ 74 h-mix1-2-n6m16             wall=1.256s ttft=0.243s tokens=64 acceptance=None
+ 75 h-copy1-1-plain            wall=1.292s ttft=0.352s tokens=64 acceptance=None
+ 76 h-copy1-1-n6m16            wall=0.760s ttft=0.291s tokens=64 acceptance=1.0
+ 77 h-explain2-1-plain         wall=1.147s ttft=0.207s tokens=64 acceptance=None
+ 78 h-explain2-1-n6m16         wall=1.197s ttft=0.197s tokens=64 acceptance=None
+ 79 h-json1-0-n6m16            wall=1.290s ttft=0.250s tokens=64 acceptance=0.04545
+ 80 h-json1-0-plain            wall=1.121s ttft=0.222s tokens=64 acceptance=None
+ 81 h-json2-1-n6m16            wall=1.188s ttft=0.172s tokens=64 acceptance=0.05
+ 82 h-json2-1-plain            wall=1.009s ttft=0.142s tokens=64 acceptance=None
+ 83 h-copy1-2-n6m16            wall=0.733s ttft=0.292s tokens=64 acceptance=1.0
+ 84 h-copy1-2-plain            wall=1.223s ttft=0.268s tokens=64 acceptance=None
+ 85 h-mix2-0-plain             wall=1.172s ttft=0.222s tokens=64 acceptance=None
+ 86 h-mix2-0-n6m16             wall=0.964s ttft=0.226s tokens=64 acceptance=None
+ 87 h-copy2-1-n6m16            wall=0.762s ttft=0.343s tokens=64 acceptance=0.76471
+ 88 h-copy2-1-plain            wall=1.050s ttft=0.240s tokens=64 acceptance=None
+ 89 h-copy1-0-n6m16            wall=0.708s ttft=0.283s tokens=64 acceptance=1.0
+ 90 h-copy1-0-plain            wall=1.098s ttft=0.278s tokens=64 acceptance=None
+ 91 h-explain2-2-plain         wall=0.946s ttft=0.141s tokens=64 acceptance=None
+ 92 h-explain2-2-n6m16         wall=0.882s ttft=0.154s tokens=64 acceptance=None
+ 93 h-json1-1-n6m16            wall=1.213s ttft=0.252s tokens=64 acceptance=0.04545
+ 94 h-json1-1-plain            wall=1.154s ttft=0.229s tokens=64 acceptance=None
+ 95 h-json2-2-n6m16            wall=1.218s ttft=0.203s tokens=64 acceptance=0.05
+ 96 h-json2-2-plain            wall=1.124s ttft=0.202s tokens=64 acceptance=None
+ 97 h-mix2-2-n6m16             wall=1.161s ttft=0.248s tokens=64 acceptance=None
+ 98 h-mix2-2-plain             wall=1.216s ttft=0.251s tokens=64 acceptance=None
+ 99 h-explain1-2-n6m16         wall=1.121s ttft=0.197s tokens=64 acceptance=0.5625
+100 h-explain1-2-plain         wall=1.183s ttft=0.204s tokens=64 acceptance=None
+101 h-explain1-0-n6m16         wall=1.110s ttft=0.204s tokens=64 acceptance=0.5625
+102 h-explain1-0-plain         wall=1.110s ttft=0.202s tokens=64 acceptance=None
+103 h-mix1-0-plain             wall=1.233s ttft=0.280s tokens=64 acceptance=None
+104 h-mix1-0-n6m16             wall=1.170s ttft=0.229s tokens=64 acceptance=None
+105 h-copy2-2-n6m16            wall=0.928s ttft=0.332s tokens=64 acceptance=0.76471
+106 h-copy2-2-plain            wall=1.154s ttft=0.336s tokens=64 acceptance=None
+107 h-json2-0-plain            wall=1.078s ttft=0.194s tokens=64 acceptance=None
+108 h-json2-0-n6m16            wall=1.267s ttft=0.198s tokens=64 acceptance=0.05
+109 h-mix2-1-plain             wall=1.238s ttft=0.283s tokens=64 acceptance=None
+110 h-mix2-1-n6m16             wall=1.163s ttft=0.246s tokens=64 acceptance=None
+111 h-copy2-0-plain            wall=1.247s ttft=0.326s tokens=64 acceptance=None
+112 h-copy2-0-n6m16            wall=0.871s ttft=0.325s tokens=64 acceptance=0.76471
+113 h-explain2-0-n6m16         wall=1.137s ttft=0.198s tokens=64 acceptance=None
+114 h-explain2-0-plain         wall=1.041s ttft=0.208s tokens=64 acceptance=None
+115 h-mix1-1-plain             wall=1.145s ttft=0.221s tokens=64 acceptance=None
+116 h-mix1-1-n6m16             wall=1.185s ttft=0.219s tokens=64 acceptance=None
+117 h-json1-2-n6m16            wall=1.317s ttft=0.243s tokens=64 acceptance=0.04545
+118 h-json1-2-plain            wall=1.198s ttft=0.239s tokens=64 acceptance=None
+119 h-explain1-1-plain         wall=1.031s ttft=0.200s tokens=64 acceptance=None
+120 h-explain1-1-n6m16         wall=0.970s ttft=0.191s tokens=64 acceptance=0.5625
+COMPLETE results

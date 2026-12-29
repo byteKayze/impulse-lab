@@ -1,0 +1,43 @@
+{
+  "runtime_version": "version: 1.2.0-dev (build 13368, commit 7b923e60a)\nbuilt with GNU 11.4.0 for Linux x86_64",
+  "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+  "server_sha256": "83e9fb9dc312deff07f9fc13b8d1d1bba6c0f4831e0120f48ce020832ab2b006",
+  "threads": 4,
+  "tokens": 64,
+  "runs": 3,
+  "cpus_available": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "cpuinfo": "model name\t: AMD EPYC 9V45 96-Core Processor",
+  "cold_server_each_trial": true,
+  "mode_argv": {
+    "plain": [
+      "--spec-type",
+      "none"
+    ],
+    "n4m8": [
+      "--spec-type",
+      "ngram-simple",
+      "--spec-ngram-simple-size-n",
+      "4",
+      "--spec-ngram-simple-size-m",
+      "8"
+    ],
+    "n6m16": [
+      "--spec-type",
+      "ngram-simple",
+      "--spec-ngram-simple-size-n",
+      "6",
+      "--spec-ngram-simple-size-m",
+      "16"
+    ]
+  }
+}

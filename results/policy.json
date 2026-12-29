@@ -1,0 +1,75 @@
+{
+  "fixed_mode": "n6m16",
+  "threshold": 2.0,
+  "plain_dev_cost_s": 8.882542453000156,
+  "dev_variants": {
+    "n4m8": {
+      "cost": 9.137889094999878,
+      "parity": false
+    },
+    "n6m16": {
+      "cost": 8.272517317000109,
+      "parity": true
+    }
+  },
+  "dev_candidates": [
+    {
+      "threshold": -1,
+      "cost": 8.272517317000109,
+      "enabled": [
+        "d-copy1",
+        "d-copy2",
+        "d-json1",
+        "d-json2",
+        "d-explain1",
+        "d-explain2",
+        "d-mix1",
+        "d-mix2"
+      ]
+    },
+    {
+      "threshold": 0.0,
+      "cost": 8.272517317000109,
+      "enabled": [
+        "d-copy1",
+        "d-copy2",
+        "d-json1",
+        "d-json2",
+        "d-explain1",
+        "d-explain2",
+        "d-mix1",
+        "d-mix2"
+      ]
+    },
+    {
+      "threshold": 2.0,
+      "cost": 8.148416388999976,
+      "enabled": [
+        "d-copy1",
+        "d-copy2",
+        "d-json1"
+      ]
+    },
+    {
+      "threshold": 3.0,
+      "cost": 8.511864839000168,
+      "enabled": [
+        "d-copy2"
+      ]
+    },
+    {
+      "threshold": 4.0,
+      "cost": 8.882542453000156,
+      "enabled": []
+    }
+  ],
+  "picked_dev": {
+    "threshold": 2.0,
+    "cost": 8.148416388999976,
+    "enabled": [
+      "d-copy1",
+      "d-copy2",
+      "d-json1"
+    ]
+  }
+}

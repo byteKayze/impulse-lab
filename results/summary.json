@@ -1,0 +1,340 @@
+{
+  "dev_exact_parity_by_prompt": {
+    "n4m8": {
+      "d-copy1": true,
+      "d-copy2": true,
+      "d-explain1": true,
+      "d-explain2": true,
+      "d-json1": true,
+      "d-json2": true,
+      "d-mix1": false,
+      "d-mix2": false
+    },
+    "n6m16": {
+      "d-copy1": true,
+      "d-copy2": true,
+      "d-explain1": true,
+      "d-explain2": true,
+      "d-json1": true,
+      "d-json2": true,
+      "d-mix1": true,
+      "d-mix2": true
+    }
+  },
+  "method": "actual baseline and ngram paired runs; routed result selects measured mode per frozen dev-only policy, not a third independent benchmark",
+  "holdout_prompts": 8,
+  "holdout_repeats": 3,
+  "holdout_executions": 48,
+  "all_executions": 120,
+  "fixed_exact_parity_prompts": 7,
+  "routed_exact_parity_prompts": 8,
+  "fixed_equivalent_speedup": null,
+  "routed_equivalent_speedup": 1.0747,
+  "routed_equivalent_cold_speedup": 1.0579,
+  "fixed_equivalent_cold_speedup": null,
+  "metrics": {
+    "plain": {
+      "sum_prompt_medians_wall_s": 9.1823,
+      "median_wall_s": 1.1503,
+      "p95_wall_s_nearest_rank": 1.247,
+      "median_ttft_s": 0.2258,
+      "p95_ttft_s_nearest_rank": 0.3358,
+      "median_end_to_end_tokens_s": 55.6389,
+      "median_peak_rss_mib": 588.748,
+      "median_model_ready_s": 0.4406,
+      "median_cold_ready_plus_request_s": 1.597,
+      "p95_cold_ready_plus_request_s_nearest_rank": 1.7156,
+      "sum_prompt_medians_cold_s": 12.7968
+    },
+    "fixed": {
+      "sum_prompt_medians_wall_s": 8.7049,
+      "median_wall_s": 1.1491,
+      "p95_wall_s_nearest_rank": 1.2898,
+      "median_ttft_s": 0.2361,
+      "p95_ttft_s_nearest_rank": 0.332,
+      "median_end_to_end_tokens_s": 55.7012,
+      "median_peak_rss_mib": 603.9961,
+      "median_model_ready_s": 0.4142,
+      "median_cold_ready_plus_request_s": 1.5475,
+      "p95_cold_ready_plus_request_s_nearest_rank": 1.7691,
+      "sum_prompt_medians_cold_s": 12.1591
+    },
+    "routed": {
+      "sum_prompt_medians_wall_s": 8.5442,
+      "median_wall_s": 1.1168,
+      "p95_wall_s_nearest_rank": 1.2898,
+      "median_ttft_s": 0.239,
+      "p95_ttft_s_nearest_rank": 0.332,
+      "median_end_to_end_tokens_s": 57.3081,
+      "median_peak_rss_mib": 588.8809,
+      "median_model_ready_s": 0.4406,
+      "median_cold_ready_plus_request_s": 1.5475,
+      "p95_cold_ready_plus_request_s_nearest_rank": 1.7748,
+      "sum_prompt_medians_cold_s": 12.0968
+    }
+  },
+  "examples": [
+    {
+      "id": "h-copy1",
+      "category": "edit",
+      "score": 2.0,
+      "route": "n6m16",
+      "same_token_ids": true,
+      "stable_plain": true,
+      "stable_fixed": true,
+      "routing_token_parity": true,
+      "wall_plain_s": 1.2231,
+      "wall_fixed_s": 0.7328,
+      "wall_routed_s": 0.7328,
+      "fixed_speedup": 1.6691,
+      "routed_speedup": 1.6691,
+      "median_acceptance": 1.0,
+      "tokens_plain": 64,
+      "tokens_fixed": 64
+    },
+    {
+      "id": "h-copy2",
+      "category": "edit",
+      "score": 2.0,
+      "route": "n6m16",
+      "same_token_ids": true,
+      "stable_plain": true,
+      "stable_fixed": true,
+      "routing_token_parity": true,
+      "wall_plain_s": 1.1544,
+      "wall_fixed_s": 0.8707,
+      "wall_routed_s": 0.8707,
+      "fixed_speedup": 1.3259,
+      "routed_speedup": 1.3259,
+      "median_acceptance": 0.7647,
+      "tokens_plain": 64,
+      "tokens_fixed": 64
+    },
+    {
+      "id": "h-explain1",
+      "category": "original",
+      "score": 0.0,
+      "route": "plain",
+      "same_token_ids": false,
+      "stable_plain": true,
+      "stable_fixed": true,
+      "routing_token_parity": true,
+      "wall_plain_s": 1.1096,
+      "wall_fixed_s": 1.1098,
+      "wall_routed_s": 1.1096,
+      "fixed_speedup": null,
+      "routed_speedup": 1.0,
+      "median_acceptance": 0.5625,
+      "tokens_plain": 64,
+      "tokens_fixed": 64
+    },
+    {
+      "id": "h-explain2",
+      "category": "original",
+      "score": 0.0,
+      "route": "plain",
+      "same_token_ids": true,
+      "stable_plain": true,
+      "stable_fixed": true,
+      "routing_token_parity": true,
+      "wall_plain_s": 1.0406,
+      "wall_fixed_s": 1.1369,
+      "wall_routed_s": 1.0406,
+      "fixed_speedup": 0.9153,
+      "routed_speedup": 1.0,
+      "median_acceptance": null,
+      "tokens_plain": 64,
+      "tokens_fixed": 64
+    },
+    {
+      "id": "h-json1",
+      "category": "structured",
+      "score": 2.0,
+      "route": "n6m16",
+      "same_token_ids": true,
+      "stable_plain": true,
+      "stable_fixed": true,
+      "routing_token_parity": true,
+      "wall_plain_s": 1.1539,
+      "wall_fixed_s": 1.2898,
+      "wall_routed_s": 1.2898,
+      "fixed_speedup": 0.8947,
+      "routed_speedup": 0.8947,
+      "median_acceptance": 0.0454,
+      "tokens_plain": 64,
+      "tokens_fixed": 64
+    },
+    {
+      "id": "h-json2",
+      "category": "structured",
+      "score": 0.0,
+      "route": "plain",
+      "same_token_ids": true,
+      "stable_plain": true,
+      "stable_fixed": true,
+      "routing_token_parity": true,
+      "wall_plain_s": 1.0776,
+      "wall_fixed_s": 1.2185,
+      "wall_routed_s": 1.0776,
+      "fixed_speedup": 0.8844,
+      "routed_speedup": 1.0,
+      "median_acceptance": 0.05,
+      "tokens_plain": 64,
+      "tokens_fixed": 64
+    },
+    {
+      "id": "h-mix1",
+      "category": "mixed",
+      "score": 0.0,
+      "route": "plain",
+      "same_token_ids": true,
+      "stable_plain": true,
+      "stable_fixed": true,
+      "routing_token_parity": true,
+      "wall_plain_s": 1.2073,
+      "wall_fixed_s": 1.1852,
+      "wall_routed_s": 1.2073,
+      "fixed_speedup": 1.0187,
+      "routed_speedup": 1.0,
+      "median_acceptance": null,
+      "tokens_plain": 64,
+      "tokens_fixed": 64
+    },
+    {
+      "id": "h-mix2",
+      "category": "mixed",
+      "score": 0.0,
+      "route": "plain",
+      "same_token_ids": true,
+      "stable_plain": true,
+      "stable_fixed": true,
+      "routing_token_parity": true,
+      "wall_plain_s": 1.2158,
+      "wall_fixed_s": 1.1613,
+      "wall_routed_s": 1.2158,
+      "fixed_speedup": 1.0469,
+      "routed_speedup": 1.0,
+      "median_acceptance": null,
+      "tokens_plain": 64,
+      "tokens_fixed": 64
+    }
+  ],
+  "policy": {
+    "fixed_mode": "n6m16",
+    "threshold": 2.0,
+    "plain_dev_cost_s": 8.882542453000156,
+    "dev_variants": {
+      "n4m8": {
+        "cost": 9.137889094999878,
+        "parity": false
+      },
+      "n6m16": {
+        "cost": 8.272517317000109,
+        "parity": true
+      }
+    },
+    "dev_candidates": [
+      {
+        "threshold": -1,
+        "cost": 8.272517317000109,
+        "enabled": [
+          "d-copy1",
+          "d-copy2",
+          "d-json1",
+          "d-json2",
+          "d-explain1",
+          "d-explain2",
+          "d-mix1",
+          "d-mix2"
+        ]
+      },
+      {
+        "threshold": 0.0,
+        "cost": 8.272517317000109,
+        "enabled": [
+          "d-copy1",
+          "d-copy2",
+          "d-json1",
+          "d-json2",
+          "d-explain1",
+          "d-explain2",
+          "d-mix1",
+          "d-mix2"
+        ]
+      },
+      {
+        "threshold": 2.0,
+        "cost": 8.148416388999976,
+        "enabled": [
+          "d-copy1",
+          "d-copy2",
+          "d-json1"
+        ]
+      },
+      {
+        "threshold": 3.0,
+        "cost": 8.511864839000168,
+        "enabled": [
+          "d-copy2"
+        ]
+      },
+      {
+        "threshold": 4.0,
+        "cost": 8.882542453000156,
+        "enabled": []
+      }
+    ],
+    "picked_dev": {
+      "threshold": 2.0,
+      "cost": 8.148416388999976,
+      "enabled": [
+        "d-copy1",
+        "d-copy2",
+        "d-json1"
+      ]
+    }
+  },
+  "meta": {
+    "runtime_version": "version: 1.2.0-dev (build 13368, commit 7b923e60a)\nbuilt with GNU 11.4.0 for Linux x86_64",
+    "model_sha256": "74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db",
+    "server_sha256": "83e9fb9dc312deff07f9fc13b8d1d1bba6c0f4831e0120f48ce020832ab2b006",
+    "threads": 4,
+    "tokens": 64,
+    "runs": 3,
+    "cpus_available": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "cpuinfo": "model name\t: AMD EPYC 9V45 96-Core Processor",
+    "cold_server_each_trial": true,
+    "mode_argv": {
+      "plain": [
+        "--spec-type",
+        "none"
+      ],
+      "n4m8": [
+        "--spec-type",
+        "ngram-simple",
+        "--spec-ngram-simple-size-n",
+        "4",
+        "--spec-ngram-simple-size-m",
+        "8"
+      ],
+      "n6m16": [
+        "--spec-type",
+        "ngram-simple",
+        "--spec-ngram-simple-size-n",
+        "6",
+        "--spec-ngram-simple-size-m",
+        "16"
+      ]
+    }
+  }
+}

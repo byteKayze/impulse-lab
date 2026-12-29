@@ -1,0 +1,9 @@
+/model.gguf
+/runtime/
+/runtime.tar.gz
+*.part
+*-download.log
+smoke.py
+smoke.log
+__pycache__/
+/results*/logs/

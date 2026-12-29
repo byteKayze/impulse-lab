@@ -1,0 +1,10 @@
+test_gate_abstains_on_output_mismatch (test_policy.PolicyTests.test_gate_abstains_on_output_mismatch) ... ok
+test_gate_abstains_without_three_percent_gain (test_policy.PolicyTests.test_gate_abstains_without_three_percent_gain) ... ok
+test_gate_selects_copy (test_policy.PolicyTests.test_gate_selects_copy) ... ok
+test_ignores_holdout_data (test_policy.PolicyTests.test_ignores_holdout_data) ... ok
+test_prompt_score (test_policy.PolicyTests.test_prompt_score) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.000s
+
+OK
