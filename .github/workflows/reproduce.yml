@@ -1,0 +1,21 @@
+name: Verify archived evidence
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: sha256sum -c SHA256SUMS
+      - run: python3 -m unittest -v test_policy.py
+      - run: |
+          cp results/summary.json /tmp/impulse-original-summary.json
+          python3 analyze.py results
+          cmp results/summary.json /tmp/impulse-original-summary.json
+          python3 chart.py results/summary.json /tmp/impulse-chart.svg
+          cmp results/benchmark.svg /tmp/impulse-chart.svg
+          git diff --exit-code
